@@ -1,0 +1,1 @@
+{"frame":"x = -unity x","ground":{"file":"ground-1m.i16.z","x0":-1030,"z0":-1030,"step":1,"w":2061,"d":2061,"unit":0.01},"walk":{"file":"walk-50cm.bits.z","x0":-1030,"z0":-1030,"step":0.5,"w":4121,"d":4121,"walkable":12229869},"mapBounds":{"center":[0,0,0],"size":[2060,0,2060]},"eyeHeight":2,"camera":{"at":[40.00001,5.589,-10.00002],"forward":[0,0,-1],"fov":50,"far":4000}}
